@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/app-runner/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/app-runner/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/medical-core/appointments/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/medical-core/appointments/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/medical-core/patient-records/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/medical-core/patient-records/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/medical-core/shared-models/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/medical-core/shared-models/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/medical-core/shared-utils/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/medical-core/shared-utils/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/medical-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/medical-core/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/shared/shared-models/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/shared/shared-models/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/shared/shared-utils/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/shared/shared-utils/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/shared/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/shared/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
